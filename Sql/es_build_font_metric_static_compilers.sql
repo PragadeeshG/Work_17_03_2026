@@ -1,0 +1,15 @@
+create table if not exists es_build_font_metric_static_compilers(
+build_identifier Integer not null,
+static_compiler_code varchar(255) null,
+static_compiler_header char null,
+static_compiler_config_id Integer null,
+static_compilering_sys_name varchar(255) null,
+metadata_count varchar(255) null,
+bootstrap_version Integer null,
+import_bootstrap_font Integer null,
+import_bootstrap_css varchar(255) null,
+only_header_threshold Integer null,
+exclude_footer varchar(255) null,
+click_delay varchar(255) null,
+containment varchar(255) null,
+constraint es_build_font_metric_static_compilers_pk primary key(build_identifier));
